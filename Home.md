@@ -53,7 +53,8 @@ Pas de surcouche complexe : les modifications restent lisibles dans le dépôt.
 │ └── build.sh
 ├── Containerfile
 ├── README.md
-└── .github/```
+└── .github/
+```
 
 
 ---
