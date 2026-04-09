@@ -50,6 +50,14 @@ Pas de surcouche complexe : les modifications restent lisibles dans le dépôt.
 ```
 .
 ├── build_files/
+| ├── files/ # contient globalement les fichiers de configuration
+| | ├── gtk
+| | ├── kitty 
+| | ├── rofi
+| | ├── sway
+| | ├── sysctl
+| | ├── waybar
+| | └── zram
 │ └── build.sh
 ├── Containerfile
 ├── README.md
