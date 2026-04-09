@@ -13,58 +13,28 @@ Cela garantit que chaque déploiement utilise exactement la même base.
 
 ## Liste des paquets
 
-> ⚠️ Liste générée à partir du script `build.sh`. À maintenir en cohérence avec celui-ci.
+### Jeux
 
-### Base
+- steam
+- lutris
 
--   git
--   nemo
--   btop
--   gvfs
--   unrar
--   unzip
--   steam
--   lutris
--   discord
--   udisks2
--   gvfs-mtp
--   gvfs-smb
--   fastfetch
--   distrobox
--   cabextract
--   file-roller
--   glib2-devel
--   vulkan-tools
--   nemo-preview
--   smartmontools
--   systemd-devel
--   nemo-fileroller
--   fira-code-fonts
--   nemo-extensions
--   pocillo-gtk-theme
--   libappindicator-gtk3
--   cascadia-code-nf-fonts
--   google-noto-sans-fonts
--   google-noto-serif-fonts
--   google-noto-emoji-fonts
--   impallari-raleway-fonts
--   folder-color-switcher-nemo
+### Communication
 
-### Multimédia
+- discord
 
--   mpv
+### Gestion de fichiers
 
-### Wayland / Sway
+- nemo
+- nemo-preview
+- nemo-extensions
+- nemo-fileroller
+- folder-color-switcher-nemo
 
--   wlogout
--   SwayNotificationCenter
--   SwayNotificationCenter-zsh-completion
+### Système / outils
 
-### Shell / console
-
--   zsh
--   kitty
--   zsh-syntax-highlighting
+- btop
+- fastfetch
+- smartmontools
 
 ---
 
