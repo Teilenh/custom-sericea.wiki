@@ -1,28 +1,53 @@
 # Paquets installés
 
-Cette page liste l’ensemble des paquets installés automatiquement lors du build via le script `build_files/build.sh`.
+Cette page liste l’ensemble des logiciels intégrés à l’image via le build.
 
 ---
 
 ## Méthode
 
-Les paquets sont ajoutés directement dans l’image au moment du build (et non via layering côté utilisateur).  
-Cela garantit que chaque déploiement utilise exactement la même base.
+- Les paquets système sont installés au build via `build.sh`
+- Les codecs sont ajoutés explicitement
+- Les applications utilisateur sont installées via Flatpak
+
+Aucune installation dynamique n’est prévue après déploiement.
 
 ---
 
-## Liste des paquets
+## Paquets système (rpm)
 
-### Jeux
+### Base / outils
 
-- steam
-- lutris
+- git
+- btop
+- fastfetch
+- distrobox
+- smartmontools
+- udisks2
 
-### Communication
+### Archivage / utilitaires
 
-- discord
+- unzip
+- unrar
+- cabextract
+- file-roller
 
-### Gestion de fichiers
+### Développement (libs)
+
+- glib2-devel
+- systemd-devel
+
+---
+
+### Shell / terminal
+
+- zsh
+- zsh-syntax-highlighting
+- kitty
+
+---
+
+### Gestion de fichiers (Nemo)
 
 - nemo
 - nemo-preview
@@ -30,25 +55,96 @@ Cela garantit que chaque déploiement utilise exactement la même base.
 - nemo-fileroller
 - folder-color-switcher-nemo
 
-### Système / outils
+---
 
-- btop
-- fastfetch
-- smartmontools
+### Réseau / fichiers distants
+
+- gvfs
+- gvfs-mtp
+- gvfs-smb
+
+---
+
+### Multimédia
+
+- mpv
+- vulkan-tools
+
+---
+
+### Jeux
+
+- steam
+- lutris
+
+---
+
+### Communication
+
+- discord
+
+---
+
+### Wayland / Sway
+
+- wlogout
+- SwayNotificationCenter
+- SwayNotificationCenter-zsh-completion
+
+---
+
+### Thèmes / UI / Fonts
+
+- pocillo-gtk-theme
+- libappindicator-gtk3
+
+#### Fonts
+
+- fira-code-fonts
+- cascadia-code-nf-fonts
+- google-noto-sans-fonts
+- google-noto-serif-fonts
+- google-noto-emoji-fonts
+- impallari-raleway-fonts
+
+---
+
+## Codecs
+
+Les codecs suivants sont installés pour assurer une compatibilité multimédia complète :
+
+- gstreamer1-plugins-base
+- gstreamer1-plugins-good
+- gstreamer1-plugins-bad-free
+- gstreamer1-plugins-bad-freeworld
+- gstreamer1-plugins-ugly
+- gstreamer1-libav
+- mozilla-openh264
+- libavcodec-freeworld
+- lame
+
+---
+
+## Applications Flatpak
+
+Applications installées côté utilisateur :
+
+- Bazaar (gestion des Flatpak)
+- Obsidian
+- Distroshelf
 
 ---
 
 ## Remarques
 
-- Aucun paquet n’est installé dynamiquement après déploiement
-- Toute modification passe par une reconstruction de l’image, je n'utilise pas rmp-ostree
+- Tous les paquets sont intégrés au build → environnement reproductible
+- Aucun usage de `rpm-ostree install`
+- Les ajouts/suppressions passent uniquement par modification du build
 
 ---
 
 ## Mise à jour
 
-Pour ajouter ou supprimer un paquet :
-
 1. Modifier `build_files/build.sh`
 2. Rebuild l’image
-3. Rebase le système sur la nouvelle version
+3. Rebase sur la nouvelle version
