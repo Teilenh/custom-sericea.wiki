@@ -10,7 +10,7 @@ L’objectif est simple : proposer une base utilisable immédiatement, avec cert
 
 ## Positionnement
 
-Cette image reste basée sur Fedora Atomic (rpm-ostree), en particulier sur l'image Sway ( anciennement Sericea ) 
+Cette image reste basée sur Fedora Sway Atomic, en particulier sur l'image Sway ( anciennement Sericea ) 
 
 - Certaines modifications système sont assumées (ex : cassé l'immutabilité de `/opt`)
 - D’autres éléments restent volontairement similaire à l’existant (ex : [configuration Sway de Fedora](https://docs.fedoraproject.org/en-US/atomic-desktops/sway-configuration-guide/))
