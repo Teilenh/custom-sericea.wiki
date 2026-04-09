@@ -148,3 +148,19 @@ Applications installées côté utilisateur :
 1. Modifier `build_files/build.sh`
 2. Rebuild l’image
 3. Rebase sur la nouvelle version
+
+## Inspection des dépendances
+
+Pour inspecter les dépendances d’un paquet :
+
+```bash
+rpm -qR <paquet>
+```
+#### exemple 
+``` rpm -qR mpv 
+``` 
+pour voir les dépendances du paquet `mpv`
+Pour voir l'arbre complet des dépendances : 
+```
+dnf repoquery --requires --resolve --recursive <paquet>
+```
