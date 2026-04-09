@@ -153,14 +153,15 @@ Applications installées côté utilisateur :
 
 Pour inspecter les dépendances d’un paquet :
 
-```bash
+``` bash
 rpm -qR <paquet>
 ```
 #### exemple 
-``` rpm -qR mpv 
+``` bash
+rpm -qR mpv 
 ``` 
 pour voir les dépendances du paquet `mpv`
 Pour voir l'arbre complet des dépendances : 
-```
+``` bash
 dnf repoquery --requires --resolve --recursive <paquet>
 ```
