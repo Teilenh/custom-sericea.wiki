@@ -30,7 +30,7 @@ L’approche est donc pragmatique : conserver ce qui fonctionne bien, ordonné l
 
 L’image inclut :
 
-- Des paquets ajoutés au build (voir `build_files/build.sh`)
+- Des paquets ajoutés au build (voir `[Package supplémentaire](https://github.com/Teilenh/custom-sericea/wiki/Package-suppl%C3%A9mentaire)`)
 - Une construction définie via le `Containerfile`
 - Des ajustements système spécifiques au projet
 
