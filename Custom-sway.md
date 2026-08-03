@@ -15,6 +15,8 @@ Autostart applications.
 Overrides and load precedence
 Fedora configuration abuses the implementation details of the Sway configuration parser ([wordexp(3p)](https://man7.org/linux/man-pages/man3/wordexp.3p.html)) to implement an overrides mechanism for the snippets.
 
+source : https://docs.fedoraproject.org/en-US/atomic-desktops/sway-configuration-guide/
+
 The priority increases from the packaged configuration to a system-wide configuration and an user configuration directories:
 
 /usr/share/sway/config.d/*.conf
